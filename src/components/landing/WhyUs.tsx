@@ -4,13 +4,13 @@ const features = [
   {
     icon: <Target className="w-10 h-10 text-white" />,
     title: "Biological Mapping",
-    description: "33027 infestation dispatch nodes. Precision mapping to locate the biological breach within your residence.",
+    description: "19136 infestation dispatch nodes. Precision mapping to locate the biological breach within your residence.",
     color: "bg-red-600"
   },
   {
     icon: <Shield className="w-10 h-10 text-white" />,
     title: "Structural Security",
-    description: "Every perimeter defense node and entry point secured to professional 33027 biological standards.",
+    description: "Every perimeter defense node and entry point secured to professional 19136 biological standards.",
     color: "bg-slate-900"
   },
   {
@@ -22,7 +22,7 @@ const features = [
   {
     icon: <ShieldCheck className="w-10 h-10 text-white" />,
     title: "Surgical Clearance",
-    description: "Zero-impact biological stabilization for the 33027 architectural envelope. Targeted recovery.",
+    description: "Zero-impact biological stabilization for the 19136 architectural envelope. Targeted recovery.",
     color: "bg-red-700"
   }
 ];
@@ -35,14 +35,14 @@ const WhyUs = () => {
           <div className="lg:w-1/2 space-y-10 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-red-600/10 text-red-600 mb-4 font-black uppercase tracking-widest text-xs border border-red-600/10 backdrop-blur-xl leading-none">
               <ShieldCheck className="w-5 h-5 animate-pulse" />
-              Why Area 33027 Pest Force?
+              Why Pest Force 19136?
             </div>
             <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 tracking-tighter leading-[0.9] italic">
                 Biological <br />
                 <span className="text-red-600 underline-offset-8">Defense Authority</span>
             </h2>
             <p className="text-slate-500 text-xl font-bold italic border-l-8 border-red-600 pl-8 tracking-tighter leading-none">
-              33027 Pest Force provides high-intensity biological restoration for subterranean and structural nodes in Miramar and Pembroke Pines. We restore biological security to the 33027 residential architecture. Call (323) 880-1224 today.
+              Pest Force 19136 provides high-intensity biological restoration for subterranean and structural nodes in Philadelphia. We restore biological security to the 19136 residential architecture. Call (323) 880-1224 today.
             </p>
             <div className="pt-10 grid grid-cols-2 gap-8 text-center md:text-left">
               <div>

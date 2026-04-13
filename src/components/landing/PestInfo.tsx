@@ -4,43 +4,43 @@ import { Button } from "@/components/ui/button";
 const PestInfo = () => {
     const questions = [
         {
-            q: "How much does emergency pest control cost in 33027?",
-            a: "Biological clearing costs in Miramar and Pembroke Pines typically range from $150 to $450 depending on the infestation node intensity. Rapid-response units provide immediate knockdown protocols to secure your residence."
+            q: "How much does emergency pest control cost in 19136?",
+            a: "Biological clearing costs in Philadelphia's 19136 region typically range from $150 to $450 depending on the infestation node intensity. Rapid-response units provide immediate knockdown protocols to secure your residence."
         },
         {
-            q: "What is the most common pest in Miramar FL 33027?",
-            a: "The Miramar-Pembroke Pines area suffers from high-density German Cockroach nodes and Ghost Ant biological breaches. Our technicians utilize surgical-grade pheromone disruption to terminate these colonies."
+            q: "What is the most common pest in Philadelphia PA 19136?",
+            a: "The Holmesburg-Mayfair corridor suffers from high-density German Cockroach nodes and Bed Bug biological breaches. Our technicians utilize surgical-grade pheromone disruption to terminate these colonies."
         },
         {
             q: "Are pest control chemicals safe for pets and children?",
             a: "We utilize eco-secure biological agents that target specific insect neurological nodes while maintaining structural safety for residential inhabitants. Protocol adherence ensures 100% security."
         },
         {
-            q: "How often do I need pest control in Florida?",
-            a: "Due to the 33027 humid climate, monthly or quarterly defense barriers are recommended to prevent perimeter breaches. Systemic maintenance is the only way to ensure biological stability."
+            q: "How often do I need pest control in Philadelphia?",
+            a: "Due to the 19136 humid climate and row-home architectural connectivity, monthly or quarterly defense barriers are recommended to prevent perimeter breaches. Systemic maintenance is the only way to ensure biological stability."
         },
         {
-            q: "Can I terminate a bed bug infestation myself?",
-            a: "Self-clearance of bed bug nodes is extremely high-risk. These organisms utilize advanced evasion tactics that require professional-grade thermal or chemical knockdown for complete termination."
+            q: "Can I terminate a roach infestation myself?",
+            a: "Self-clearance of high-density roach nodes is extremely high-risk in 19136. These organisms utilize advanced evasion tactics that require professional-grade thermal or chemical knockdown for complete termination."
         },
         {
-            q: "Why do I have roaches if my house is clean?",
-            a: "Roaches are biological opportunists. They utilize microscopic structural breaches for entry and moisture nodes for survival. Cleanliness is secondary to systemic perimeter security."
+            q: "Why do I have pests if my Philadelphia house is clean?",
+            a: "Pests are biological opportunists. In 19136, they utilize microscopic structural breaches and shared plumbing nodes for entry. Cleanliness is secondary to systemic perimeter security."
         },
         {
             q: "How long does a pest control treatment last?",
-            a: "Standard biological barriers provide 60 to 90 days of active defense. However, systemic weather events in Miramar can degrade these nodes faster, requiring localized re-fortification."
+            a: "Standard biological barriers provide 60 to 90 days of active defense. However, systemic weather events in Philadelphia can degrade these nodes faster, requiring localized re-fortification."
         },
         {
-            q: "What are the signs of a termite breach?",
+            q: "What are the signs of a termite breach in PA?",
             a: "Look for mud-tube architectural anomalies, discarded biological wings at entry points, and hollow structural resonances. These indicate an active subterranean termite Siege Node."
         },
         {
-            q: "Do pest control clear rodents also?",
-            a: "Our master-aligned units handle both insectoid and mammalian breaches. Rodent control involves structural exclusion protocols and tactical neutralization vectors."
+            q: "Do pest control clear rodents in 19136?",
+            a: "Our master-aligned units handle both insectoid and mammalian breaches. Rodent control in Philadelphia involves structural exclusion protocols and tactical neutralization vectors."
         },
         {
-            q: "Are monthly pest control services worth the cost?",
+            q: "Are quarterly pest control services worth the cost?",
             a: "Absolutely. The architectural damage caused by a single unchecked infestation node far exceeds the cost of a systemic defensive barrier. Total security is a long-term investment."
         },
         {
@@ -48,8 +48,8 @@ const PestInfo = () => {
             a: "Ensure all perimeter nodes are accessible. Secure biological food sources and clear furniture from structural intersection points for high-intensity agent deployment."
         },
         {
-            q: "Do you provide emergency 24/7 dispatch?",
-            a: "Yes. Our command center operates 24/7/365 to handle emergency biological breaches in Miramar and Pembroke Pines FL 33027. Call (323) 880-1224 for immediate unit deployment."
+            q: "Do you provide emergency 24/7 dispatch in 19136?",
+            a: "Yes. Our command center operates 24/7/365 to handle emergency biological breaches in Philadelphia PA 19136. Call (323) 880-1224 for immediate unit deployment."
         }
     ];
 
@@ -60,7 +60,7 @@ const PestInfo = () => {
             
             <div className="container mx-auto px-4 relative z-10">
                 <div className="max-w-4xl mx-auto text-center mb-16 space-y-6">
-                    <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-red-600/10 border border-red-500/30 text-red-500 font-bold uppercase tracking-widest text-xs mb-4 leading-none">
+                    <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-red-600/10 border border-red-500/30 text-red-500 font-bold uppercase tracking-widest text-xs mb-4 leading-none italic">
                         <AlertCircle className="w-4 h-4" />
                         Professional Dispatch: (323) 880-1224
                     </div>
@@ -93,7 +93,7 @@ const PestInfo = () => {
                                 <div className="mt-8 pt-8 border-t border-white/5 flex items-center justify-between">
                                     <div className="flex items-center gap-2 group-hover:translate-x-2 transition-transform duration-300">
                                         <div className="w-2 h-2 rounded-full bg-red-600 group-hover:animate-ping" />
-                                        <span className="text-[10px] font-black text-slate-500 uppercase tracking-widest">Bio-Secure Secured</span>
+                                        <span className="text-[10px] font-black text-slate-500 tracking-widest italic">Bio-Secure Secured</span>
                                     </div>
                                     <ShieldCheck className="w-4 h-4 text-slate-700 font-black group-hover:text-red-600 transition-colors" />
                                 </div>
@@ -112,10 +112,10 @@ const PestInfo = () => {
                                 Biological Breach Detected?
                             </h3>
                             <p className="text-white/90 text-xl font-bold tracking-widest italic opacity-80 leading-none">
-                                Dispatch 33027 Termination Units For Immediate Knockdown
+                                Dispatch 19136 Termination Units For Immediate Knockdown
                             </p>
                         </div>
-                        <Button size="lg" variant="secondary" className="bg-white text-slate-950 hover:bg-slate-100 h-24 px-12 rounded-[1rem] text-3xl font-black shadow-2xl transition-all hover:scale-105 uppercase tracking-tighter w-full md:w-auto flex items-center gap-4 group border border-slate-200 shadow-white/10" asChild>
+                        <Button size="lg" variant="secondary" className="bg-white text-slate-950 hover:bg-slate-100 h-24 px-12 rounded-[1rem] text-3xl font-black shadow-2xl transition-all hover:scale-105 tracking-tighter w-full md:w-auto flex items-center gap-4 group border border-slate-200 shadow-white/10 shadow-inner" asChild>
                             <a href="tel:3238801224">
                                 <Phone className="w-8 h-8 group-hover:rotate-12 transition-transform fill-slate-950/20" />
                                 (323) 880-1224

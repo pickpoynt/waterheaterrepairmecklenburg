@@ -9,7 +9,7 @@ interface HeroProps {
 }
 
 const Hero = ({ 
-  title = "Emergency Pest Control 33027", 
+  title = "Emergency Pest Control 19136", 
   subtitle = "High-Intensity Biological Security. Restoring Infestation Defense Stability 24/7.", 
   phone = "(323) 880-1224", 
   image = "/4.png" 
@@ -35,16 +35,16 @@ const Hero = ({
         <div className="max-w-4xl space-y-12">
           <div className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md animate-fade-in text-white/90 shadow-2xl leading-none">
             <ShieldCheck className="w-5 h-5 text-red-600 animate-pulse" />
-            <span className="text-xs font-black uppercase tracking-[0.3em]">Miramar FL 33027 Dispatch Node Activated</span>
+            <span className="text-xs font-black uppercase tracking-[0.3em]">Philadelphia PA 19136 Dispatch Node Activated</span>
           </div>
           
           <h1 className="text-4xl md:text-6xl lg:text-8xl font-heading font-black text-white mb-8 leading-[1.0] tracking-tighter animate-title-slide">
              Emergency Pest <br />
-            <span className="text-[#FFD700] drop-shadow-[0_0_20px_rgba(255,215,0,0.3)] tracking-tighter italic">Control 33027</span>
+            <span className="text-[#FFD700] drop-shadow-[0_0_20px_rgba(255,215,0,0.3)] tracking-tighter italic">Control 19136</span>
           </h1>
           
           <p className="text-xl md:text-3xl text-slate-200 mb-12 leading-relaxed max-w-2xl font-black italic animate-fade-in-up drop-shadow-md border-l-4 border-red-600 pl-6 tracking-tighter">
-            Our Miramar technicians provide master-aligned biological clearing for immediate residential stability. Rapid infestation termination deployed across all 33027 zones.
+            Our Philadelphia technicians provide master-aligned biological clearing for immediate residential stability. Rapid infestation termination deployed across all 19136 zones.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-8 py-10 animate-fade-in-up delay-200">
@@ -55,7 +55,7 @@ const Hero = ({
                 </a>
             </Button>
             <div className="flex flex-col items-center sm:items-start select-none">
-              <p className="text-slate-500 font-black tracking-[0.2em] text-xs mb-3 flex items-center gap-2 leading-none">
+              <p className="text-slate-500 font-black tracking-[0.2em] text-xs mb-3 flex items-center gap-2 leading-none italic">
                 <ShieldCheck className="w-4 h-4" />
                 Security Protocol Ready
               </p>

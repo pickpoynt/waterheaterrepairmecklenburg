@@ -10,16 +10,16 @@ import FloatingCallButton from "@/components/ui/FloatingCallButton";
 import RandomLinks from "@/components/landing/RandomLinks";
 
 const Index = () => {
-  const keyword = "Pest Control 33027";
-  const firmName = "Area 33027 Pest Force";
+  const keyword = "Pest Control 19136";
+  const firmName = "Pest Force 19136";
   const phone = "(323) 880-1224";
-  const zips = "33027, 33028, 33029"; // 33027 area
+  const zips = "19136, 19114, 19152, 19135"; // Surrounding Philadelphia zips
 
   return (
     <div className="min-h-screen bg-slate-950 text-white">
       <Helmet>
         <title>{`${keyword} | ${phone}`}</title>
-        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 high-intensity emergency pest termination and infestation control in Miramar and Pembroke Pines, FL 33027. Call ${phone} now for immediate assistance.`} />
+        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 high-intensity emergency pest termination and infestation control in Philadelphia, PA 19136. Call ${phone} now for immediate assistance.`} />
         
         {/* LocalBusiness Schema */}
         <script type="application/ld+json">
@@ -29,22 +29,22 @@ const Index = () => {
             "name": firmName,
             "image": "/4.png",
             "@id": "",
-            "url": "https://pestcontrol33027.vercel.app/",
+            "url": "https://pestcontrol19136.vercel.app/",
             "telephone": "3238801224",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "33027 Biological Defense Sector",
-              "addressLocality": "Miramar",
-              "addressRegion": "FL",
-              "postalCode": "33027",
+              "streetAddress": "19136 Biological Defense Sector",
+              "addressLocality": "Philadelphia",
+              "addressRegion": "PA",
+              "postalCode": "19136",
               "addressCountry": "US"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": 25.9760,
-              "longitude": -80.3003
+              "latitude": 40.0401,
+              "longitude": -75.0256
             },
-            "servesCrawl": ["33027", "33028", "33029"],
+            "servesCrawl": ["19136"],
             "openingHoursSpecification": {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": [
@@ -68,7 +68,7 @@ const Index = () => {
             },
             "areaServed": {
               "@type": "City",
-              "name": "Miramar"
+              "name": "Philadelphia"
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",

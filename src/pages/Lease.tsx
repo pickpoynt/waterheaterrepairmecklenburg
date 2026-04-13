@@ -24,7 +24,7 @@ const Lease = () => {
                                 <span className="text-slate-950 underline decoration-white/30 underline-offset-8">Termination Node</span>
                             </h1>
                             <p className="text-xl md:text-3xl text-white/90 font-black italic uppercase leading-none tracking-tighter">
-                                Dominate 33027 Pest Control for just $19/month.
+                                Dominate 19136 Pest Control for just $19/month.
                             </p>
                         </div>
 
@@ -35,7 +35,7 @@ const Lease = () => {
                                     <ul className="space-y-6">
                                         {[
                                             "Exclusive Protocol: (323) 880-1224",
-                                            "Direct Dispatch From Miramar 33027",
+                                            "Direct Dispatch From Philadelphia 19136",
                                             "Master-Aligned Bio SEO Optimization",
                                             "No Contractual Lock-in - Cancel Anytime",
                                             "Instant Biological Authority"
@@ -53,7 +53,7 @@ const Lease = () => {
                                 <div className="bg-slate-50 rounded-[2rem] p-12 border border-slate-200 text-center flex flex-col justify-center relative shadow-inner overflow-hidden group">
                                     <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rotate-45 -mr-12 -mt-12 transition-transform duration-500 group-hover:translate-x-4 group-hover:-translate-y-4" />
                                     <div className="text-[100px] font-black text-slate-950 leading-[0.8] mb-4 uppercase italic tracking-tighter group-hover:scale-110 transition-transform">$19</div>
-                                    <div className="text-red-600 font-black uppercase tracking-[0.4em] text-xs mb-10 italic leading-none">PER MONTH / 33027 NODE</div>
+                                    <div className="text-red-600 font-black uppercase tracking-[0.4em] text-xs mb-10 italic leading-none">PER MONTH / 19136 NODE</div>
                                     <Button className="w-full bg-slate-950 hover:bg-slate-900 text-white h-24 text-2xl font-black rounded-[1.5rem] shadow-2xl transition-all hover:scale-105 group border border-white/10 uppercase tracking-tighter" asChild>
                                         <a href="mailto:leasemynumber@gmail.com" className="flex items-center justify-center gap-4">
                                             Secure This Node
@@ -80,7 +80,7 @@ const Lease = () => {
                                             <Phone className="w-8 h-8 text-white group-hover:animate-pulse" />
                                         </div>
                                         <div className="text-left">
-                                            <p className="text-slate-500 text-[10px] font-black uppercase tracking-widest leading-none mb-2 italic">Node Dial</p>
+                                            <p className="text-slate-500 text-[10px] font-black uppercase tracking-widest leading-none mb-2 italic uppercase">Node Dial</p>
                                             <span className="text-2xl font-black text-slate-900 italic tracking-tighter uppercase leading-none">(323) 880-1224</span>
                                         </div>
                                     </div>
