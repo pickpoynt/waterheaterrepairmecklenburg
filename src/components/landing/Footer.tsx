@@ -11,11 +11,11 @@ const Footer = () => {
                                 <ShieldCheck className="text-white w-8 h-8" />
                             </div>
                             <div>
-                                <span className="font-heading font-black text-2xl block leading-none uppercase tracking-tighter">Pest Control</span>
-                                <span className="text-[10px] font-black text-red-500 uppercase tracking-[0.3em] leading-none mt-1">Force 33027</span>
+                                <span className="font-heading font-black text-2xl block leading-none tracking-tighter">Pest Control</span>
+                                <span className="text-[10px] font-black text-red-500 tracking-[0.3em] leading-none mt-1">Force 33027</span>
                             </div>
                         </div>
-                        <p className="text-slate-400 leading-relaxed font-black italic uppercase tracking-tighter text-sm">
+                        <p className="text-slate-400 leading-relaxed font-black italic tracking-tighter text-sm">
                             High-intensity biological termination for the residential envelopes of Miramar and Pembroke Pines, FL 33027. Restoring biological stability 24/7/365.
                         </p>
                     </div>
@@ -41,7 +41,7 @@ const Footer = () => {
                         </p>
                         <div className="flex flex-wrap gap-3">
                             {["33027", "33028", "33029", "33025"].map((zip) => (
-                                <span key={zip} className="px-3 py-1 bg-white/5 border border-white/10 text-[10px] font-black text-slate-300 uppercase italic tracking-widest hover:border-red-600/50 transition-colors cursor-default">
+                                <span key={zip} className="px-3 py-1 bg-white/5 border border-white/10 text-[10px] font-black text-slate-300 italic tracking-widest hover:border-red-600/50 transition-colors cursor-default">
                                     {zip}
                                 </span>
                             ))}
@@ -76,8 +76,8 @@ const Footer = () => {
 
                     <div className="bg-white/5 p-10 shadow-2xl relative overflow-hidden border border-white/10">
                         <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 blur-[80px]" />
-                        <p className="text-slate-500 text-[11px] leading-relaxed font-black italic text-center uppercase tracking-tighter">
-                            <span className="text-slate-300 font-black block mb-4 uppercase tracking-[0.3em]">Biological Notice & Disclaimer</span>
+                        <p className="text-slate-500 text-[11px] leading-relaxed font-black italic text-center tracking-tighter">
+                            <span className="text-slate-300 font-black block mb-4 tracking-[0.3em]">Biological Notice & Disclaimer</span>
                             This site is a free service to assist homeowners in connecting with local service contractors. All contractors are independent and this site does not warrant or guarantee any work performed. It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary license and insurance required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site.
                         </p>
                     </div>

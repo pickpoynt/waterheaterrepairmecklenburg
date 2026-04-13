@@ -64,11 +64,11 @@ const PestInfo = () => {
                         <AlertCircle className="w-4 h-4" />
                         Professional Dispatch: (323) 880-1224
                     </div>
-                    <h2 className="text-4xl md:text-6xl font-heading font-black text-white uppercase tracking-tighter leading-none italic">
+                    <h2 className="text-4xl md:text-6xl font-heading font-black text-white tracking-tighter leading-none italic">
                         Biological Defense <br />
                         <span className="text-[#FFD700]">Expert Knowledge Base</span>
                     </h2>
-                    <p className="text-slate-400 text-lg md:text-2xl font-bold italic border-b-2 border-red-600/30 pb-6 uppercase tracking-tighter leading-none">
+                    <p className="text-slate-400 text-lg md:text-2xl font-bold italic border-b-2 border-red-600/30 pb-6 tracking-tighter leading-none">
                         Architectural Security & Infestation Termination Solutions
                     </p>
                 </div>
@@ -82,11 +82,11 @@ const PestInfo = () => {
                             </div>
                             
                             <div className="relative z-10 flex flex-col h-full">
-                                <h3 className="text-xl font-black text-white mb-6 uppercase leading-tight tracking-tighter flex items-start gap-3 italic group-hover:text-red-500 transition-colors">
+                                <h3 className="text-xl font-black text-white mb-6 leading-tight tracking-tighter flex items-start gap-3 italic group-hover:text-red-500 transition-colors">
                                     <div className="w-2 h-8 bg-red-600 shrink-0" />
                                     {faq.q}
                                 </h3>
-                                <p className="text-slate-400 font-medium italic leading-relaxed text-sm flex-grow uppercase tracking-tight">
+                                <p className="text-slate-400 font-medium italic leading-relaxed text-sm flex-grow tracking-tight">
                                     {faq.a}
                                 </p>
                                 
@@ -108,10 +108,10 @@ const PestInfo = () => {
                     
                     <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
                         <div className="text-center md:text-left space-y-4">
-                            <h3 className="text-3xl md:text-5xl font-heading font-black text-white uppercase tracking-tighter leading-none italic">
+                            <h3 className="text-3xl md:text-5xl font-heading font-black text-white tracking-tighter leading-none italic">
                                 Biological Breach Detected?
                             </h3>
-                            <p className="text-white/90 text-xl font-bold uppercase tracking-widest italic opacity-80 leading-none">
+                            <p className="text-white/90 text-xl font-bold tracking-widest italic opacity-80 leading-none">
                                 Dispatch 33027 Termination Units For Immediate Knockdown
                             </p>
                         </div>

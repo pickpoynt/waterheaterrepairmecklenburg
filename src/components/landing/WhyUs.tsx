@@ -37,11 +37,11 @@ const WhyUs = () => {
               <ShieldCheck className="w-5 h-5 animate-pulse" />
               Why Area 33027 Pest Force?
             </div>
-            <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 uppercase tracking-tighter leading-[0.9] italic">
+            <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 tracking-tighter leading-[0.9] italic">
                 Biological <br />
                 <span className="text-red-600 underline-offset-8">Defense Authority</span>
             </h2>
-            <p className="text-slate-500 text-xl font-bold italic border-l-8 border-red-600 pl-8 uppercase tracking-tighter leading-none">
+            <p className="text-slate-500 text-xl font-bold italic border-l-8 border-red-600 pl-8 tracking-tighter leading-none">
               33027 Pest Force provides high-intensity biological restoration for subterranean and structural nodes in Miramar and Pembroke Pines. We restore biological security to the 33027 residential architecture. Call (323) 880-1224 today.
             </p>
             <div className="pt-10 grid grid-cols-2 gap-8 text-center md:text-left">
@@ -63,8 +63,8 @@ const WhyUs = () => {
                 <div className="w-20 h-20 rounded-2xl bg-white/10 flex items-center justify-center p-4 mb-8 group-hover:scale-110 transition-transform">
                   {feature.icon}
                 </div>
-                <h3 className="text-2xl font-black mb-6 uppercase italic tracking-tighter group-hover:text-red-400 transition-colors leading-none">{feature.title}</h3>
-                <p className="text-white/80 font-black italic uppercase leading-none text-[10px] tracking-[0.2em] flex-grow">{feature.description}</p>
+                <h3 className="text-2xl font-black mb-6 tracking-tighter group-hover:text-red-400 transition-colors leading-none italic">{feature.title}</h3>
+                <p className="text-white/80 font-black italic leading-none text-[10px] tracking-[0.2em] flex-grow">{feature.description}</p>
                 <div className="mt-8 pt-8 border-t border-white/5 opacity-40">
                   <ShieldCheck className="w-6 h-6 ml-auto" />
                 </div>

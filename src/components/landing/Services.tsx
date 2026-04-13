@@ -31,11 +31,11 @@ const Services = () => {
             <ShieldCheck className="w-4 h-4" />
             33027 Biological Security Core
           </div>
-          <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 uppercase tracking-tighter leading-[0.9] italic">
+          <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 tracking-tighter leading-[0.9] italic">
             Biological Breach <br />
             <span className="text-red-600 font-black">Termination Services</span>
           </h2>
-          <p className="text-slate-500 text-xl font-bold italic leading-none max-w-2xl mx-auto border-t border-slate-100 pt-8 uppercase tracking-tighter">
+          <p className="text-slate-500 text-xl font-bold italic leading-none max-w-2xl mx-auto border-t border-slate-100 pt-8 tracking-tighter">
             Advanced infestation navigation and node-focused clearing for every 33027 architectural envelope.
           </p>
         </div>
@@ -51,8 +51,8 @@ const Services = () => {
                 </div>
               </div>
               <div className="p-10 flex flex-col flex-grow">
-                <h3 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tighter leading-none italic">{service.title}</h3>
-                <p className="text-slate-500 text-lg mb-8 leading-relaxed font-medium italic flex-grow uppercase tracking-tight">{service.description}</p>
+                <h3 className="text-3xl font-black text-slate-900 mb-6 tracking-tighter leading-none italic">{service.title}</h3>
+                <p className="text-slate-500 text-lg mb-8 leading-relaxed font-medium italic flex-grow tracking-tight">{service.description}</p>
                 <div className="pt-8 border-t border-slate-200">
                   <a href="tel:3238801224" className="flex items-center justify-between w-full text-slate-950 hover:text-red-600 transition-colors">
                     <span className="font-black uppercase tracking-widest text-xs leading-none">Deploy Unit Now</span>
