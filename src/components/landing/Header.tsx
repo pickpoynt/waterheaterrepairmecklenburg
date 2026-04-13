@@ -41,7 +41,7 @@ const Header = () => {
                             <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest leading-none mb-1 text-right italic">Termination Command</p>
                             <a href="tel:3238801224" className="text-2xl font-black text-white hover:text-red-500 transition-all duration-300 tracking-tighter leading-none">(323) 880-1224</a>
                         </div>
-                        <Button className="bg-red-600 hover:bg-red-700 text-white font-black px-4 sm:px-8 h-12 sm:h-14 rounded-xl sm:rounded-2xl shadow-lg shadow-red-900/20 text-[10px] sm:text-sm tracking-widest flex items-center gap-2 group border border-white/10" asChild>
+                        <Button className="bg-red-600 hover:bg-red-700 text-white font-black px-4 sm:px-8 h-12 rounded-xl shadow-lg shadow-red-900/20 text-[10px] sm:text-sm tracking-widest flex md:hidden items-center gap-2 group border border-white/10" asChild>
                             <a href="tel:3238801224">
                                 <Phone className="w-4 h-4 mr-0 sm:mr-2 animate-pulse" />
                                 <span className="hidden xs:inline">Click to Call</span>
