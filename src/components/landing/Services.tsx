@@ -16,7 +16,7 @@ const services = [
   },
   {
     title: "Emergency Siege Control",
-    description: "Rapid-deploy units for high-intensity rodent and insectoid breaches. Immediate biological stability restoration across Miramar 33023.",
+    description: "Rapid-deploy units for high-intensity rodent and insectoid breaches. Immediate biological stability restoration across 33027.",
     image: "/3.png",
     icon: <Zap className="w-6 h-6 text-red-500" />
   }
@@ -29,14 +29,14 @@ const Services = () => {
         <div className="max-w-4xl mx-auto text-center mb-20 space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-600/10 text-red-600 mb-4 font-black uppercase tracking-widest text-xs leading-none">
             <ShieldCheck className="w-4 h-4" />
-            Miramar FL 33023 Security Core
+            33027 Biological Security Core
           </div>
           <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 uppercase tracking-tighter leading-[0.9] italic">
             Biological Breach <br />
             <span className="text-red-600 font-black">Termination Services</span>
           </h2>
           <p className="text-slate-500 text-xl font-bold italic leading-none max-w-2xl mx-auto border-t border-slate-100 pt-8 uppercase tracking-tighter">
-            Advanced infestation navigation and node-focused clearing for every 33023 architectural envelope.
+            Advanced infestation navigation and node-focused clearing for every 33027 architectural envelope.
           </p>
         </div>
 

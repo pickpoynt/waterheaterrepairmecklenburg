@@ -10,16 +10,16 @@ import FloatingCallButton from "@/components/ui/FloatingCallButton";
 import RandomLinks from "@/components/landing/RandomLinks";
 
 const Index = () => {
-  const keyword = "Pest Control 33023";
-  const firmName = "Area 33023 Pest Force";
+  const keyword = "Pest Control 33027";
+  const firmName = "Area 33027 Pest Force";
   const phone = "(323) 880-1224";
-  const zips = "33023, 33024, 33025, 33083, 33021";
+  const zips = "33027, 33028, 33029"; // 33027 area
 
   return (
     <div className="min-h-screen bg-slate-950 text-white">
       <Helmet>
-        <title>{keyword}</title>
-        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 high-intensity emergency pest termination and infestation control in Miramar and Hollywood, FL 33023. Call ${phone} now for immediate assistance.`} />
+        <title>{`${keyword} | ${phone}`}</title>
+        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 high-intensity emergency pest termination and infestation control in Miramar and Pembroke Pines, FL 33027. Call ${phone} now for immediate assistance.`} />
         
         {/* LocalBusiness Schema */}
         <script type="application/ld+json">
@@ -29,22 +29,22 @@ const Index = () => {
             "name": firmName,
             "image": "/4.png",
             "@id": "",
-            "url": "https://pestcontrol33023.vercel.app/",
+            "url": "https://pestcontrol33027.vercel.app/",
             "telephone": "3238801224",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "33023 Biological Defense Sector",
+              "streetAddress": "33027 Biological Defense Sector",
               "addressLocality": "Miramar",
               "addressRegion": "FL",
-              "postalCode": "33023",
+              "postalCode": "33027",
               "addressCountry": "US"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": 25.9860,
-              "longitude": -80.2003
+              "latitude": 25.9760,
+              "longitude": -80.3003
             },
-            "servesCrawl": ["33023", "33024", "33025"],
+            "servesCrawl": ["33027", "33028", "33029"],
             "openingHoursSpecification": {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": [

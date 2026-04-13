@@ -4,12 +4,12 @@ import { Button } from "@/components/ui/button";
 const PestInfo = () => {
     const questions = [
         {
-            q: "How much does emergency pest control cost in 33023?",
-            a: "Biological clearing costs in Miramar, FL typically range from $150 to $450 depending on the infestation node intensity. Rapid-response units provide immediate knockdown protocols to secure your residence."
+            q: "How much does emergency pest control cost in 33027?",
+            a: "Biological clearing costs in Miramar and Pembroke Pines typically range from $150 to $450 depending on the infestation node intensity. Rapid-response units provide immediate knockdown protocols to secure your residence."
         },
         {
-            q: "What is the most common pest in Hollywood FL 33023?",
-            a: "The Miramar-Hollywood corridor suffers from high-density German Cockroach nodes and Ghost Ant biological breaches. Our technicians utilize surgical-grade pheromone disruption to terminate these colonies."
+            q: "What is the most common pest in Miramar FL 33027?",
+            a: "The Miramar-Pembroke Pines area suffers from high-density German Cockroach nodes and Ghost Ant biological breaches. Our technicians utilize surgical-grade pheromone disruption to terminate these colonies."
         },
         {
             q: "Are pest control chemicals safe for pets and children?",
@@ -17,7 +17,7 @@ const PestInfo = () => {
         },
         {
             q: "How often do I need pest control in Florida?",
-            a: "Due to the 33023 humid climate, monthly or quarterly defense barriers are recommended to prevent perimeter breaches. Systemic maintenance is the only way to ensure biological stability."
+            a: "Due to the 33027 humid climate, monthly or quarterly defense barriers are recommended to prevent perimeter breaches. Systemic maintenance is the only way to ensure biological stability."
         },
         {
             q: "Can I terminate a bed bug infestation myself?",
@@ -49,7 +49,7 @@ const PestInfo = () => {
         },
         {
             q: "Do you provide emergency 24/7 dispatch?",
-            a: "Yes. Our command center operates 24/7/365 to handle emergency biological breaches in Miramar and Hollywood FL 33023. Call (323) 880-1224 for immediate unit deployment."
+            a: "Yes. Our command center operates 24/7/365 to handle emergency biological breaches in Miramar and Pembroke Pines FL 33027. Call (323) 880-1224 for immediate unit deployment."
         }
     ];
 
@@ -112,7 +112,7 @@ const PestInfo = () => {
                                 Biological Breach Detected?
                             </h3>
                             <p className="text-white/90 text-xl font-bold uppercase tracking-widest italic opacity-80 leading-none">
-                                Dispatch 33023 Termination Units For Immediate Knockdown
+                                Dispatch 33027 Termination Units For Immediate Knockdown
                             </p>
                         </div>
                         <Button size="lg" variant="secondary" className="bg-white text-slate-950 hover:bg-slate-100 h-24 px-12 rounded-[1rem] text-3xl font-black shadow-2xl transition-all hover:scale-105 uppercase tracking-tighter w-full md:w-auto flex items-center gap-4 group border border-slate-200 shadow-white/10" asChild>

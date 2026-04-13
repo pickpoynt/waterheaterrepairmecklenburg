@@ -1,10 +1,10 @@
 
 const RandomLinks = () => {
   const links = [
+    { text: "Pest Control 33023", url: "https://pestcontrol33023.vercel.app/" },
     { text: "Wasp Nest Removal Hillsborough NC", url: "https://waspnestremovalhillsboroughnc.vercel.app/" },
     { text: "Earwig Exterminator Denver", url: "https://earwigexterminatordenver.vercel.app/" },
-    { text: "Centipede Repellent Hawaii", url: "https://centipederepellenthawaii.vercel.app/" },
-    { text: "Pest Control South Point Ohio", url: "https://pestcontrolsouthpointohio.vercel.app/" }
+    { text: "Centipede Repellent Hawaii", url: "https://centipederepellenthawaii.vercel.app/" }
   ];
 
   return (

@@ -3,26 +3,26 @@ import { ShieldCheck, Zap, Bug, Target, Shield, Clock, Award, Hammer, Search, Ac
 const features = [
   {
     icon: <Target className="w-10 h-10 text-white" />,
-    title: "BIOLOGICAL MAPPING",
-    description: "33023 INFESTATION DISPATCH NODES. PRECISION MAPPING TO LOCATE THE BIOLOGICAL BREACH WITHIN YOUR RESIDENCE.",
+    title: "Biological Mapping",
+    description: "33027 infestation dispatch nodes. Precision mapping to locate the biological breach within your residence.",
     color: "bg-red-600"
   },
   {
     icon: <Shield className="w-10 h-10 text-white" />,
-    title: "STRUCTURAL SECURITY",
-    description: "EVERY PERIMETER DEFENSE NODE AND ENTRY POINT SECURED TO PROFESSIONAL MIRAMAR FL BIOLOGICAL STANDARDS.",
+    title: "Structural Security",
+    description: "Every perimeter defense node and entry point secured to professional 33027 biological standards.",
     color: "bg-slate-900"
   },
   {
     icon: <Zap className="w-10 h-10 text-white" />,
-    title: "TERMINATION NODES",
-    description: "MASTER-ALIGNED TECHNICIANS UTILIZE INDUSTRIAL-GRADE BIOLOGICAL AGENTS TO RECLAIM YOUR RESIDENTIAL STABILITY.",
+    title: "Termination Nodes",
+    description: "Master-aligned technicians utilize industrial-grade biological agents to reclaim your residential stability.",
     color: "bg-slate-800"
   },
   {
     icon: <ShieldCheck className="w-10 h-10 text-white" />,
-    title: "SURGICAL CLEARANCE",
-    description: "ZERO-IMPACT BIOLOGICAL STABILIZATION FOR THE MIRAMAR FL 33023 ARCHITECTURAL ENVELOPE. TARGETED RECOVERY.",
+    title: "Surgical Clearance",
+    description: "Zero-impact biological stabilization for the 33027 architectural envelope. Targeted recovery.",
     color: "bg-red-700"
   }
 ];
@@ -35,23 +35,23 @@ const WhyUs = () => {
           <div className="lg:w-1/2 space-y-10 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-red-600/10 text-red-600 mb-4 font-black uppercase tracking-widest text-xs border border-red-600/10 backdrop-blur-xl leading-none">
               <ShieldCheck className="w-5 h-5 animate-pulse" />
-              WHY AREA 33023 PEST FORCE?
+              Why Area 33027 Pest Force?
             </div>
             <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 uppercase tracking-tighter leading-[0.9] italic">
-                BIOLOGICAL <br />
-                <span className="text-red-600 underline-offset-8">DEFENSE AUTHORITY</span>
+                Biological <br />
+                <span className="text-red-600 underline-offset-8">Defense Authority</span>
             </h2>
             <p className="text-slate-500 text-xl font-bold italic border-l-8 border-red-600 pl-8 uppercase tracking-tighter leading-none">
-              33023 PEST FORCE PROVIDES HIGH-INTENSITY BIOLOGICAL RESTORATION FOR SUBTERRANEAN AND STRUCTURAL NODES. WE RESTORE BIOLOGICAL SECURITY TO MIRAMAR'S 33023 RESIDENTIAL ARCHITECTURE. CALL (323) 880-1224 TODAY.
+              33027 Pest Force provides high-intensity biological restoration for subterranean and structural nodes in Miramar and Pembroke Pines. We restore biological security to the 33027 residential architecture. Call (323) 880-1224 today.
             </p>
             <div className="pt-10 grid grid-cols-2 gap-8 text-center md:text-left">
               <div>
                 <p className="text-4xl font-black text-slate-950 mb-2 uppercase italic tracking-tighter leading-none">100%</p>
-                <p className="text-xs font-black text-red-600 uppercase tracking-widest leading-none">BIOLOGICAL SECURE</p>
+                <p className="text-xs font-black text-red-600 uppercase tracking-widest leading-none">Biological Secure</p>
               </div>
               <div>
                 <p className="text-4xl font-black text-slate-950 mb-2 uppercase italic tracking-tighter leading-none">24/7</p>
-                <p className="text-xs font-black text-red-600 uppercase tracking-widest leading-none">BREACH MONITORING</p>
+                <p className="text-xs font-black text-red-600 uppercase tracking-widest leading-none">Breach Monitoring</p>
               </div>
             </div>
           </div>
