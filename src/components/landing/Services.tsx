@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 const services = [
   {
     title: "Biological Termination",
-    description: "Surgical-grade agent deployment to eradicate German Cockroach nodes and Bed Bug biological breaches. 100% knockdown accuracy in 19136.",
+    description: "Surgical-grade agent deployment to eradicate German Cockroach nodes and Bed Bug biological breaches. 100% knockdown accuracy in 19115.",
     image: "/1.png",
     icon: <Bug className="w-6 h-6 text-red-500" />
   },
@@ -16,7 +16,7 @@ const services = [
   },
   {
     title: "Emergency Siege Control",
-    description: "Rapid-deploy units for high-intensity rodent and insectoid breaches. Immediate biological stability restoration across Philadelphia 19136.",
+    description: "Rapid-deploy units for high-intensity rodent and insectoid breaches. Immediate biological stability restoration across Philadelphia 19115.",
     image: "/3.png",
     icon: <Zap className="w-6 h-6 text-red-500" />
   }
@@ -27,16 +27,16 @@ const Services = () => {
     <section id="services" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-20 space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-600/10 text-red-600 mb-4 font-black uppercase tracking-widest text-xs leading-none">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-600/10 text-red-600 mb-4 font-black uppercase tracking-widest text-xs leading-none italic">
             <ShieldCheck className="w-4 h-4" />
-            Philadelphia PA 19136 Security Core
+            Philadelphia PA 19115 Security Core
           </div>
-          <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 tracking-tighter leading-[0.9] italic">
+          <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 tracking-tighter leading-[0.9] italic uppercase">
             Biological Breach <br />
             <span className="text-red-600 font-black">Termination Services</span>
           </h2>
-          <p className="text-slate-500 text-xl font-bold italic leading-none max-w-2xl mx-auto border-t border-slate-100 pt-8 tracking-tighter">
-            Advanced infestation navigation and node-focused clearing for every 19136 architectural envelope.
+          <p className="text-slate-500 text-xl font-bold italic leading-none max-w-2xl mx-auto border-t border-slate-100 pt-8 tracking-tighter uppercase">
+            Advanced infestation navigation and node-focused clearing for every 19115 architectural envelope.
           </p>
         </div>
 
@@ -51,11 +51,11 @@ const Services = () => {
                 </div>
               </div>
               <div className="p-10 flex flex-col flex-grow">
-                <h3 className="text-3xl font-black text-slate-900 mb-6 tracking-tighter leading-none italic">{service.title}</h3>
-                <p className="text-slate-500 text-lg mb-8 leading-relaxed font-medium italic flex-grow tracking-tight">{service.description}</p>
+                <h3 className="text-3xl font-black text-slate-900 mb-6 tracking-tighter leading-none italic uppercase">{service.title}</h3>
+                <p className="text-slate-500 text-lg mb-8 leading-relaxed font-medium italic flex-grow tracking-tight uppercase">{service.description}</p>
                 <div className="pt-8 border-t border-slate-200">
                   <a href="tel:3238801224" className="flex items-center justify-between w-full text-slate-950 hover:text-red-600 transition-colors">
-                    <span className="font-black uppercase tracking-widest text-xs leading-none">Deploy Unit Now</span>
+                    <span className="font-black uppercase tracking-widest text-xs leading-none italic">Deploy Unit Now</span>
                     <ArrowRight className="w-6 h-6 group-hover:translate-x-2 transition-transform" />
                   </a>
                 </div>

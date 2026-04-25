@@ -4,12 +4,12 @@ import { Button } from "@/components/ui/button";
 const PestInfo = () => {
     const questions = [
         {
-            q: "How much does emergency pest control cost in 19136?",
-            a: "Biological clearing costs in Philadelphia's 19136 region typically range from $150 to $450 depending on the infestation node intensity. Rapid-response units provide immediate knockdown protocols to secure your residence."
+            q: "How much does emergency pest control cost in 19115?",
+            a: "Biological clearing costs in Philadelphia's 19115 region typically range from $150 to $450 depending on the infestation node intensity. Rapid-response units provide immediate knockdown protocols to secure your residence."
         },
         {
-            q: "What is the most common pest in Philadelphia PA 19136?",
-            a: "The Holmesburg-Mayfair corridor suffers from high-density German Cockroach nodes and Bed Bug biological breaches. Our technicians utilize surgical-grade pheromone disruption to terminate these colonies."
+            q: "What is the most common pest in Philadelphia PA 19115?",
+            a: "The Northeast Philadelphia corridor suffers from high-density German Cockroach nodes and Bed Bug biological breaches. Our technicians utilize surgical-grade pheromone disruption to terminate these colonies."
         },
         {
             q: "Are pest control chemicals safe for pets and children?",
@@ -17,15 +17,15 @@ const PestInfo = () => {
         },
         {
             q: "How often do I need pest control in Philadelphia?",
-            a: "Due to the 19136 humid climate and row-home architectural connectivity, monthly or quarterly defense barriers are recommended to prevent perimeter breaches. Systemic maintenance is the only way to ensure biological stability."
+            a: "Due to the 19115 humid climate and row-home architectural connectivity, monthly or quarterly defense barriers are recommended to prevent perimeter breaches. Systemic maintenance is the only way to ensure biological stability."
         },
         {
             q: "Can I terminate a roach infestation myself?",
-            a: "Self-clearance of high-density roach nodes is extremely high-risk in 19136. These organisms utilize advanced evasion tactics that require professional-grade thermal or chemical knockdown for complete termination."
+            a: "Self-clearance of high-density roach nodes is extremely high-risk in 19115. These organisms utilize advanced evasion tactics that require professional-grade thermal or chemical knockdown for complete termination."
         },
         {
             q: "Why do I have pests if my Philadelphia house is clean?",
-            a: "Pests are biological opportunists. In 19136, they utilize microscopic structural breaches and shared plumbing nodes for entry. Cleanliness is secondary to systemic perimeter security."
+            a: "Pests are biological opportunists. In 19115, they utilize microscopic structural breaches and shared plumbing nodes for entry. Cleanliness is secondary to systemic perimeter security."
         },
         {
             q: "How long does a pest control treatment last?",
@@ -36,7 +36,7 @@ const PestInfo = () => {
             a: "Look for mud-tube architectural anomalies, discarded biological wings at entry points, and hollow structural resonances. These indicate an active subterranean termite Siege Node."
         },
         {
-            q: "Do pest control clear rodents in 19136?",
+            q: "Do pest control clear rodents in 19115?",
             a: "Our master-aligned units handle both insectoid and mammalian breaches. Rodent control in Philadelphia involves structural exclusion protocols and tactical neutralization vectors."
         },
         {
@@ -48,8 +48,8 @@ const PestInfo = () => {
             a: "Ensure all perimeter nodes are accessible. Secure biological food sources and clear furniture from structural intersection points for high-intensity agent deployment."
         },
         {
-            q: "Do you provide emergency 24/7 dispatch in 19136?",
-            a: "Yes. Our command center operates 24/7/365 to handle emergency biological breaches in Philadelphia PA 19136. Call (323) 880-1224 for immediate unit deployment."
+            q: "Do you provide emergency 24/7 dispatch in 19115?",
+            a: "Yes. Our command center operates 24/7/365 to handle emergency biological breaches in Philadelphia PA 19115. Call (323) 880-1224 for immediate unit deployment."
         }
     ];
 
@@ -64,7 +64,7 @@ const PestInfo = () => {
                         <AlertCircle className="w-4 h-4" />
                         Professional Dispatch: (323) 880-1224
                     </div>
-                    <h2 className="text-4xl md:text-6xl font-heading font-black text-white tracking-tighter leading-none italic">
+                    <h2 className="text-4xl md:text-6xl font-heading font-black text-white tracking-tighter leading-none italic uppercase">
                         Biological Defense <br />
                         <span className="text-[#FFD700]">Expert Knowledge Base</span>
                     </h2>
@@ -93,10 +93,23 @@ const PestInfo = () => {
                                 <div className="mt-8 pt-8 border-t border-white/5 flex items-center justify-between">
                                     <div className="flex items-center gap-2 group-hover:translate-x-2 transition-transform duration-300">
                                         <div className="w-2 h-2 rounded-full bg-red-600 group-hover:animate-ping" />
-                                        <span className="text-[10px] font-black text-slate-500 tracking-widest italic">Bio-Secure Secured</span>
+                                        <span className="text-[10px] font-black text-slate-500 tracking-widest italic uppercase">Bio-Secure Secured</span>
                                     </div>
                                     <ShieldCheck className="w-4 h-4 text-slate-700 font-black group-hover:text-red-600 transition-colors" />
                                 </div>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+
+                {/* Images in content */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+                    {[1, 2, 3].map((num) => (
+                        <div key={num} className="aspect-video relative overflow-hidden rounded-none border border-white/10 shadow-2xl group">
+                            <img src={`/${num}.png`} alt={`Infestation Node ${num}`} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                            <div className="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent opacity-60" />
+                            <div className="absolute bottom-4 left-4">
+                                <span className="text-[10px] font-black text-white uppercase tracking-[0.4em] italic bg-red-600 px-3 py-1">Node Analysis 0{num}</span>
                             </div>
                         </div>
                     ))}
@@ -108,11 +121,11 @@ const PestInfo = () => {
                     
                     <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
                         <div className="text-center md:text-left space-y-4">
-                            <h3 className="text-3xl md:text-5xl font-heading font-black text-white tracking-tighter leading-none italic">
+                            <h3 className="text-3xl md:text-5xl font-heading font-black text-white tracking-tighter leading-none italic uppercase">
                                 Biological Breach Detected?
                             </h3>
-                            <p className="text-white/90 text-xl font-bold tracking-widest italic opacity-80 leading-none">
-                                Dispatch 19136 Termination Units For Immediate Knockdown
+                            <p className="text-white/90 text-xl font-bold tracking-widest italic opacity-80 leading-none uppercase">
+                                Dispatch 19115 Termination Units For Immediate Knockdown
                             </p>
                         </div>
                         <Button size="lg" variant="secondary" className="bg-white text-slate-950 hover:bg-slate-100 h-24 px-12 rounded-[1rem] text-3xl font-black shadow-2xl transition-all hover:scale-105 tracking-tighter w-full md:w-auto flex items-center gap-4 group border border-slate-200 shadow-white/10 shadow-inner" asChild>

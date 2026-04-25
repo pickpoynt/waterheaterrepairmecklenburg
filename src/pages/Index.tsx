@@ -6,20 +6,21 @@ import WhyUs from "@/components/landing/WhyUs";
 import Contact from "@/components/landing/Contact";
 import Footer from "@/components/landing/Footer";
 import PestInfo from "@/components/landing/PestInfo";
+import BlogQuestions from "@/components/landing/BlogQuestions";
 import FloatingCallButton from "@/components/ui/FloatingCallButton";
 import RandomLinks from "@/components/landing/RandomLinks";
 
 const Index = () => {
-  const keyword = "Pest Control 19136";
-  const firmName = "Pest Force 19136";
+  const keyword = "Pest Control 19115";
+  const firmName = "Pest Control 19115 Experts";
   const phone = "(323) 880-1224";
-  const zips = "19136, 19114, 19152, 19135"; // Surrounding Philadelphia zips
+  const zip = "19115";
 
   return (
     <div className="min-h-screen bg-slate-950 text-white">
       <Helmet>
-        <title>{`${keyword} | ${phone}`}</title>
-        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 high-intensity emergency pest termination and infestation control in Philadelphia, PA 19136. Call ${phone} now for immediate assistance.`} />
+        <title>{`${keyword} | ${firmName} | ${phone}`}</title>
+        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 expert emergency pest control and extermination in Philadelphia, PA ${zip}. Call ${phone} now for immediate assistance.`} />
         
         {/* LocalBusiness Schema */}
         <script type="application/ld+json">
@@ -29,22 +30,22 @@ const Index = () => {
             "name": firmName,
             "image": "/4.png",
             "@id": "",
-            "url": "https://pestcontrol19136.vercel.app/",
+            "url": "https://pestcontrol19115.vercel.app/",
             "telephone": "3238801224",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "19136 Biological Defense Sector",
+              "streetAddress": "Philadelphia Professional Services Zone",
               "addressLocality": "Philadelphia",
               "addressRegion": "PA",
-              "postalCode": "19136",
+              "postalCode": zip,
               "addressCountry": "US"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": 40.0401,
-              "longitude": -75.0256
+              "latitude": 40.0898,
+              "longitude": -75.0296
             },
-            "servesCrawl": ["19136"],
+            "servesCrawl": [zip],
             "openingHoursSpecification": {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": [
@@ -72,20 +73,20 @@ const Index = () => {
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
-              "name": "Pest Elimination Services",
+              "name": "Pest Control Services",
               "itemListElement": [
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Ant Termination"
+                    "name": "Ant and Roach Termination"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Roach Infestation Disruption"
+                    "name": "Rodent and Wildlife Exclusion"
                   }
                 }
               ]
@@ -99,6 +100,7 @@ const Index = () => {
       <Services />
       <WhyUs />
       <PestInfo />
+      <BlogQuestions />
       <Contact />
       <RandomLinks />
       <Footer />
