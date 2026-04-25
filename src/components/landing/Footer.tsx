@@ -11,12 +11,12 @@ const Footer = () => {
                                 <ShieldCheck className="text-white w-8 h-8" />
                             </div>
                             <div>
-                                <span className="font-heading font-black text-2xl block leading-none tracking-tighter uppercase italic">Pest Control 19115</span>
-                                <span className="text-[10px] font-black text-red-500 tracking-[0.3em] leading-none mt-1 uppercase italic">19115 Node</span>
+                                <span className="font-heading font-black text-2xl block leading-none tracking-tighter uppercase italic">Pest Control 19215</span>
+                                <span className="text-[10px] font-black text-red-500 tracking-[0.3em] leading-none mt-1 uppercase italic">19215 Node</span>
                             </div>
                         </div>
                         <p className="text-slate-400 leading-relaxed font-black italic tracking-tighter text-sm">
-                            High-intensity biological termination for the residential envelopes of Philadelphia, PA 19115. Restoring biological stability 24/7/365.
+                            High-intensity biological termination for the residential envelopes of Philadelphia, PA 19215. Restoring biological stability 24/7/365.
                         </p>
                     </div>
 
@@ -37,10 +37,10 @@ const Footer = () => {
                     <div>
                         <h4 className="font-black text-white mb-8 tracking-[0.2em] text-xs underline decoration-red-600/50 underline-offset-8 leading-none uppercase italic">Biological Nodes</h4>
                         <p className="text-slate-400 text-[10px] leading-relaxed mb-6 font-black italic tracking-widest uppercase">
-                            Philadelphia PA & 19115 Nodes:
+                            Philadelphia PA & 19215 Nodes:
                         </p>
                         <div className="flex flex-wrap gap-3">
-                            {["19115", "19116", "19152", "19114", "19154", "19006", "19046"].map((zip) => (
+                            {["19215", "19124", "19134", "19137", "19140", "19120", "19111"].map((zip) => (
                                 <span key={zip} className="px-3 py-1 bg-white/5 border border-white/10 text-[10px] font-black text-slate-300 italic tracking-widest hover:border-red-600/50 transition-colors cursor-default uppercase">
                                     {zip}
                                 </span>
@@ -70,7 +70,7 @@ const Footer = () => {
                         </div>
                         <div className="text-center md:text-left">
                             <p className="text-slate-600 text-[10px] font-black tracking-[0.3em] mb-3 leading-none italic uppercase">Biological NAP</p>
-                            <p className="text-slate-300 font-black text-sm italic tracking-tight leading-none uppercase">Pest Control 19115, Philadelphia, PA 19115</p>
+                            <p className="text-slate-300 font-black text-sm italic tracking-tight leading-none uppercase">Pest Control 19215, Philadelphia, PA 19215</p>
                         </div>
                     </div>
 
@@ -84,7 +84,7 @@ const Footer = () => {
 
                     <div className="text-center">
                         <p className="text-slate-700 text-[10px] font-black italic uppercase">
-                            © {new Date().getFullYear()} Philadelphia Pest Control 19115. All system protocols reserved.
+                            © {new Date().getFullYear()} Philadelphia Pest Control 19215. All system protocols reserved.
                         </p>
                     </div>
                 </div>

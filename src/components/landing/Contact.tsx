@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone, MapPin, Clock, ShieldCheck, Mail, Target } from "lucide-react";
+import { Phone, Clock, ShieldCheck, Target } from "lucide-react";
 
 const Contact = () => {
   return (
@@ -14,7 +14,7 @@ const Contact = () => {
               <span className="text-red-600">Pest Dispatch</span>
             </h2>
             <p className="text-2xl text-slate-300 mb-16 leading-relaxed font-black italic border-l-8 border-red-600 pl-8 tracking-tighter uppercase">
-              Pest Control 19115 technicians are on call across all Philadelphia 19115 nodes. Restoring your home's biological stability with high-intensity clearing.
+              Pest Control 19215 technicians are on call across all Philadelphia 19215 nodes. Restoring your home's biological stability with high-intensity clearing.
             </p>
 
             <div className="space-y-12">
@@ -43,8 +43,8 @@ const Contact = () => {
                   <Target className="w-8 h-8" />
                 </div>
                 <div>
-                  <p className="text-slate-500 text-[10px] font-black tracking-[0.3em] mb-2 leading-none italic uppercase">19115 Coverage</p>
-                  <p className="text-2xl font-black text-white tracking-tighter italic leading-none uppercase">Philadelphia PA 19115 Nodes</p>
+                  <p className="text-slate-500 text-[10px] font-black tracking-[0.3em] mb-2 leading-none italic uppercase">19215 Coverage</p>
+                  <p className="text-2xl font-black text-white tracking-tighter italic leading-none uppercase">Philadelphia PA 19215 Nodes</p>
                 </div>
               </div>
             </div>
@@ -55,7 +55,7 @@ const Contact = () => {
             <div className="relative z-10 text-center lg:text-left space-y-10">
               <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white/20 text-white mb-4 font-black uppercase tracking-widest text-xs border border-white/10 leading-none italic">
                 <ShieldCheck className="w-5 h-5 animate-pulse" />
-                Philadelphia Pest Control 19115
+                Philadelphia Pest Control 19215
               </div>
               <h3 className="text-3xl md:text-6xl font-heading font-black text-white mb-8 tracking-tighter leading-none italic uppercase">
                 Active Biological <br />Node Breach?

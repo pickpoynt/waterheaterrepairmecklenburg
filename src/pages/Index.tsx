@@ -11,10 +11,10 @@ import FloatingCallButton from "@/components/ui/FloatingCallButton";
 import RandomLinks from "@/components/landing/RandomLinks";
 
 const Index = () => {
-  const keyword = "Pest Control 19115";
-  const firmName = "Pest Control 19115 Experts";
+  const keyword = "Pest Control 19215";
+  const firmName = "Pest Control 19215 Experts";
   const phone = "(323) 880-1224";
-  const zip = "19115";
+  const zip = "19215";
 
   return (
     <div className="min-h-screen bg-slate-950 text-white">
@@ -30,7 +30,7 @@ const Index = () => {
             "name": firmName,
             "image": "/4.png",
             "@id": "",
-            "url": "https://pestcontrol19115.vercel.app/",
+            "url": "https://pestcontrol19215.vercel.app/",
             "telephone": "3238801224",
             "address": {
               "@type": "PostalAddress",
@@ -42,8 +42,8 @@ const Index = () => {
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": 40.0898,
-              "longitude": -75.0296
+              "latitude": 40.0165,
+              "longitude": -75.1311
             },
             "servesCrawl": [zip],
             "openingHoursSpecification": {

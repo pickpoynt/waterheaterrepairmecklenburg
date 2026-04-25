@@ -1,10 +1,9 @@
-import { Zap, ShieldCheck, Target, Bug, ArrowRight, Activity, Search } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Zap, ShieldCheck, Bug, ArrowRight } from "lucide-react";
 
 const services = [
   {
     title: "Biological Termination",
-    description: "Surgical-grade agent deployment to eradicate German Cockroach nodes and Bed Bug biological breaches. 100% knockdown accuracy in 19115.",
+    description: "Surgical-grade agent deployment to eradicate German Cockroach nodes and Bed Bug biological breaches. 100% knockdown accuracy in 19215.",
     image: "/1.png",
     icon: <Bug className="w-6 h-6 text-red-500" />
   },
@@ -16,7 +15,7 @@ const services = [
   },
   {
     title: "Emergency Siege Control",
-    description: "Rapid-deploy units for high-intensity rodent and insectoid breaches. Immediate biological stability restoration across Philadelphia 19115.",
+    description: "Rapid-deploy units for high-intensity rodent and insectoid breaches. Immediate biological stability restoration across Philadelphia 19215.",
     image: "/3.png",
     icon: <Zap className="w-6 h-6 text-red-500" />
   }
@@ -29,14 +28,14 @@ const Services = () => {
         <div className="max-w-4xl mx-auto text-center mb-20 space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-600/10 text-red-600 mb-4 font-black uppercase tracking-widest text-xs leading-none italic">
             <ShieldCheck className="w-4 h-4" />
-            Philadelphia PA 19115 Security Core
+            Philadelphia PA 19215 Security Core
           </div>
           <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 tracking-tighter leading-[0.9] italic uppercase">
             Biological Breach <br />
             <span className="text-red-600 font-black">Termination Services</span>
           </h2>
           <p className="text-slate-500 text-xl font-bold italic leading-none max-w-2xl mx-auto border-t border-slate-100 pt-8 tracking-tighter uppercase">
-            Advanced infestation navigation and node-focused clearing for every 19115 architectural envelope.
+            Advanced infestation navigation and node-focused clearing for every 19215 architectural envelope.
           </p>
         </div>
 

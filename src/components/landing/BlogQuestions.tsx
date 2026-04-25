@@ -1,100 +1,88 @@
-import { BookOpen, Phone } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ShieldCheck, Bug, Zap, Target, Search, Activity } from "lucide-react";
+
+const blogQuestions = [
+    {
+        q: "What are the most common pests in 19215 Philadelphia?",
+        a: "The 19215 node frequently reports German Cockroaches, Bed Bugs, and Norway Rats. Our termination protocols are specifically calibrated for these local biological strains."
+    },
+    {
+        q: "How do I identify a termite breach in my 19215 home?",
+        a: "Look for mud tubes on the foundation, discarded wings near entry points, and hollow-sounding wood. Immediate node inspection is required if these signals are detected."
+    },
+    {
+        q: "Why are bed bugs so difficult to eradicate in 19215?",
+        a: "Bed bugs have developed systemic resistance to standard treatments. We utilize master-aligned, high-intensity biological clearing to ensure 100% knockdown."
+    },
+    {
+        q: "Can ants cause structural damage to Philadelphia residences?",
+        a: "Carpenter ants can compromise structural integrity by nesting in damp wood. Our perimeter defense nodes prevent these breaches from intersecting with your architectural envelope."
+    },
+    {
+        q: "How often should I deploy a perimeter defense protocol?",
+        a: "For the 19215 area, we recommend a quarterly biological stabilization schedule to maintain a secure perimeter against seasonal insectoid migrations."
+    },
+    {
+        q: "What is the danger of a rodent breach in 19215?",
+        a: "Rodents carry pathogens and can compromise electrical nodes by gnawing. Rapid exclusion and termination are essential for residential stability."
+    },
+    {
+        q: "Are your termination agents safe for children and pets?",
+        a: "We utilize surgically precise deployment of eco-calibrated agents that target pest biology while remaining neutral to human and pet biological nodes."
+    },
+    {
+        q: "What should I do during a cockroach siege?",
+        a: "Clear all biological food sources, secure moisture nodes, and activate the 19215 emergency dispatch hotline at (323) 880-1224 immediately."
+    },
+    {
+        q: "How do you handle spider infestations in Philadelphia?",
+        a: "We target both the spiders and their prey nodes. By eliminating the biological support chain, we ensure long-term stability for your 19215 residence."
+    },
+    {
+        q: "What signals a flea infestation in my node?",
+        a: "Signals include persistent biological irritation (bites), visible flea activity on pets, and movement on carpets. Immediate high-intensity clearing is required."
+    },
+    {
+        q: "How can I prevent pest breaches in the 19215 area?",
+        a: "Seal architectural gaps, manage waste nodes effectively, and establish a professional biological defensive barrier around your property."
+    },
+    {
+        q: "Why choose our 19215 dispatch units?",
+        a: "Our units are master-aligned with Philadelphia's specific pest biology and utilize state-of-the-art termination protocols for absolute clearance."
+    }
+];
 
 const BlogQuestions = () => {
-    const blogPosts = [
-        {
-            q: "What are the most common pests in Philadelphia 19115?",
-            a: "The 19115 area frequently deals with German Cockroaches, Bed Bugs, and Norway Rats. These pests thrive in the mixed residential and commercial zones of Northeast Philadelphia, requiring specialized termination protocols."
-        },
-        {
-            q: "How much does a professional pest control visit cost in 19115?",
-            a: "Standard residential treatments typically range from $150 to $350. Emergency dispatch for active biological breaches may incur higher costs depending on the intensity of the infestation and the agents required for knockdown."
-        },
-        {
-            q: "Is monthly pest control worth it for Philadelphia homes?",
-            a: "Yes. Given the high architectural connectivity in 19115, a systemic defensive barrier is essential to prevent perimeter breaches. Preventative maintenance is far more cost-effective than emergency termination."
-        },
-        {
-            q: "How do I get rid of roaches in my 19115 apartment permanently?",
-            a: "Permanent termination requires surgical-grade pheromone disruption and systemic baiting. Store-bought sprays often only scatter the colony, whereas professional units target the primary breeding nodes."
-        },
-        {
-            q: "What is the most effective way to kill bed bugs in 19115?",
-            a: "Thermal remediation or high-intensity chemical knockdown are the only proven methods for total bed bug eradication. We utilize master-aligned protocols to ensure 100% biological clearance."
-        },
-        {
-            q: "Are modern pest control chemicals safe for my family?",
-            a: "We utilize eco-secure agents designed to target insect neurological systems without impacting human or pet safety. Protocol-compliant applications ensure a secure environment post-treatment."
-        },
-        {
-            q: "How often should you spray for bugs in Philadelphia PA?",
-            a: "For maximum structural security, we recommend re-fortifying your defensive barrier every 60-90 days. High-moisture seasons in PA may require more frequent node checks to maintain stability."
-        },
-        {
-            q: "Can I handle a rat infestation in 19115 by myself?",
-            a: "Self-exclusion is rarely successful against Philadelphia's high-intelligence rodent populations. Our units use tactical exclusion and advanced neutralization to secure structural integrity."
-        },
-        {
-            q: "What attracts rats and mice to homes in Northeast Philadelphia?",
-            a: "Microscopic structural breaches and unsecured biological food sources are primary attractants. In 19115, shared utility corridors provide easy transit for mammalian pests."
-        },
-        {
-            q: "How long does it take for pest control to show results?",
-            a: "Initial knockdown occurs within 24-48 hours. However, total colony disruption may take 7-14 days as systemic agents move through the infestation population nodes."
-        },
-        {
-            q: "Why am I seeing more bugs after the treatment sprayed?",
-            a: "This is a sign of successful disruption. Our agents flush pests out of deep structural voids, making them visible as they succumb to the termination protocols."
-        },
-        {
-            q: "Does home insurance cover pest infestation damage in 19115?",
-            a: "Most standard policies do not cover biological breaches, as they are considered preventable maintenance. This makes regular defensive barrier fortification a critical financial safeguard."
-        }
-    ];
-
     return (
-        <section className="py-24 bg-slate-950 relative overflow-hidden">
-            <div className="container mx-auto px-4 relative z-10">
-                <div className="flex flex-col mb-16 border-l-4 border-[#FFD700] pl-8">
-                    <span className="text-red-600 font-black uppercase tracking-[0.4em] text-xs mb-4 italic leading-none">Biological Analysis Report</span>
-                    <h2 className="text-4xl md:text-6xl font-heading font-black text-white tracking-tighter leading-none italic uppercase">
-                        The 19115 <span className="text-[#FFD700]">Pest Defense</span> Journal
+        <section className="py-24 bg-white relative overflow-hidden">
+            <div className="container mx-auto px-4 md:px-6 relative z-10">
+                <div className="text-center mb-20 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 text-slate-500 font-black uppercase tracking-widest text-[10px] italic">
+                        <Activity className="w-4 h-4" />
+                        19215 Biological Intelligence Hub
+                    </div>
+                    <h2 className="text-4xl md:text-7xl font-heading font-black text-slate-950 tracking-tighter leading-none italic uppercase">
+                        Expert <br />
+                        <span className="text-red-600">Knowledge Base</span>
                     </h2>
                 </div>
 
-                <div className="grid md:grid-cols-2 gap-0 border border-white/10 shadow-2xl">
-                    {blogPosts.map((post, index) => (
-                        <div key={index} className="bg-slate-900/50 p-12 border border-white/5 hover:bg-slate-900 transition-colors group">
-                            <div className="flex items-start gap-6">
-                                <div className="text-[#FFD700] font-black text-2xl opacity-30 group-hover:opacity-100 transition-opacity italic">
-                                    #{String(index + 1).padStart(2, '0')}
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {blogQuestions.map((item, index) => (
+                        <div key={index} className="group bg-slate-50 p-10 rounded-[2.5rem] border border-slate-100 hover:border-red-600/30 transition-all duration-500 hover:shadow-2xl hover:shadow-red-900/10 hover:-translate-y-2 flex flex-col h-full shadow-xl">
+                            <div className="flex items-center gap-4 mb-8">
+                                <div className="w-12 h-12 rounded-2xl bg-white flex items-center justify-center shadow-lg group-hover:bg-red-600 transition-colors duration-500">
+                                    <Search className="w-6 h-6 text-red-600 group-hover:text-white transition-colors duration-500" />
                                 </div>
-                                <div className="space-y-6">
-                                    <h3 className="text-xl md:text-2xl font-black text-white leading-tight tracking-tight italic group-hover:text-red-500 transition-colors uppercase">
-                                        {post.q}
-                                    </h3>
-                                    <p className="text-slate-400 font-medium leading-relaxed italic text-sm md:text-base border-l border-white/10 pl-6">
-                                        {post.a}
-                                    </p>
-                                </div>
+                                <span className="font-black text-slate-300 group-hover:text-red-600/50 transition-colors italic uppercase tracking-widest text-xs leading-none">Intelligence Node {index + 1}</span>
+                            </div>
+                            <h3 className="text-xl font-black text-slate-950 mb-6 leading-none uppercase italic tracking-tighter group-hover:text-red-600 transition-colors">{item.q}</h3>
+                            <p className="text-slate-500 font-black italic uppercase text-[10px] leading-relaxed tracking-wide flex-grow">{item.a}</p>
+                            <div className="mt-8 pt-8 border-t border-slate-200 flex justify-between items-center opacity-40 group-hover:opacity-100 transition-opacity">
+                                <ShieldCheck className="w-6 h-6 text-slate-400 group-hover:text-red-600" />
+                                <Zap className="w-6 h-6 text-slate-400 group-hover:text-red-600" />
                             </div>
                         </div>
                     ))}
-                </div>
-
-                {/* Call to action square box */}
-                <div className="mt-20 bg-[#FFD700] p-12 flex flex-col md:flex-row items-center justify-between gap-8 border-4 border-white shadow-[0_0_50px_rgba(255,215,0,0.2)]">
-                    <div className="space-y-2">
-                        <h4 className="text-3xl font-black text-slate-950 tracking-tighter leading-none uppercase">Need Immediate Termination?</h4>
-                        <p className="text-slate-900 font-bold italic leading-none uppercase">Dispatch Units To 19115 Within 60 Minutes</p>
-                    </div>
-                    <Button className="bg-slate-950 hover:bg-red-600 text-white h-20 px-12 rounded-none text-2xl font-black transition-all hover:scale-105 tracking-tighter shadow-2xl border-2 border-white uppercase" asChild>
-                        <a href="tel:3238801224" className="flex items-center gap-3">
-                            <Phone className="w-6 h-6" />
-                            (323) 880-1224
-                        </a>
-                    </Button>
                 </div>
             </div>
         </section>
