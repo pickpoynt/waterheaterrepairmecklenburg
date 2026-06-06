@@ -5,23 +5,23 @@ import Services from "@/components/landing/Services";
 import WhyUs from "@/components/landing/WhyUs";
 import Contact from "@/components/landing/Contact";
 import Footer from "@/components/landing/Footer";
-import PestInfo from "@/components/landing/PestInfo";
+import HeaterInfo from "@/components/landing/HeaterInfo";
 import BlogQuestions from "@/components/landing/BlogQuestions";
 import FloatingCallButton from "@/components/ui/FloatingCallButton";
 import RandomLinks from "@/components/landing/RandomLinks";
 
 const Index = () => {
-  const keyword = "Pest Control 19215";
-  const firmName = "Pest Control 19215 Experts";
+  const keyword = "Water Heater Repair Mecklenburg";
+  const firmName = "Water Heater Repair Mecklenburg Experts";
   const phone = "(323) 880-1224";
-  const zip = "19215";
+  const location = "Mecklenburg County, NC";
 
   return (
     <div className="min-h-screen bg-slate-950 text-white">
       <Helmet>
         <title>{`${keyword} | ${firmName} | ${phone}`}</title>
-        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 expert emergency pest control and extermination in Philadelphia, PA ${zip}. Call ${phone} now for immediate assistance.`} />
-        
+        <meta name="description" content={`Professional ${keyword}. ${firmName} provides 24/7 expert water heater repair, replacement, and installation in ${location}. Call ${phone} now for immediate service.`} />
+
         {/* LocalBusiness Schema */}
         <script type="application/ld+json">
           {JSON.stringify({
@@ -30,22 +30,21 @@ const Index = () => {
             "name": firmName,
             "image": "/4.png",
             "@id": "",
-            "url": "https://pestcontrol19215.vercel.app/",
+            "url": "https://waterheaterrepairmecklenburg.vercel.app/",
             "telephone": "3238801224",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "Philadelphia Professional Services Zone",
-              "addressLocality": "Philadelphia",
-              "addressRegion": "PA",
-              "postalCode": zip,
+              "streetAddress": "Mecklenburg Professional Services Zone",
+              "addressLocality": "Charlotte",
+              "addressRegion": "NC",
+              "postalCode": "28205",
               "addressCountry": "US"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": 40.0165,
-              "longitude": -75.1311
+              "latitude": 35.2271,
+              "longitude": -80.8431
             },
-            "servesCrawl": [zip],
             "openingHoursSpecification": {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": [
@@ -62,31 +61,31 @@ const Index = () => {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Service",
-            "serviceType": "Emergency Pest Control",
+            "serviceType": "Water Heater Repair",
             "provider": {
               "@type": "LocalBusiness",
               "name": firmName
             },
             "areaServed": {
               "@type": "City",
-              "name": "Philadelphia"
+              "name": "Charlotte"
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
-              "name": "Pest Control Services",
+              "name": "Water Heater Services",
               "itemListElement": [
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Ant and Roach Termination"
+                    "name": "Water Heater Repair"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Rodent and Wildlife Exclusion"
+                    "name": "Water Heater Replacement"
                   }
                 }
               ]
@@ -99,7 +98,7 @@ const Index = () => {
       <Hero />
       <Services />
       <WhyUs />
-      <PestInfo />
+      <HeaterInfo />
       <BlogQuestions />
       <Contact />
       <RandomLinks />
